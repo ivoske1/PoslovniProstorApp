@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/konfiguracija/Konfiguracija.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/main/Main.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/server/ObradaKlijentskihZahteva.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/forme/ServerskaForma.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/nbproject/project.properties</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/controller/Controller.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ApstraktnaGenerickaOperacija.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/grad/VratiGradSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/osoba/KreirajOsobaSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/osoba/VratiOsobeSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/termindezurstva/VratiTerminDezurstvaSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ugovor/KreirajUgovorSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ugovor/ObrisiUgovorSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ugovor/VratiUgovorSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ugovor/ZapamtiUgovorSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/zaposlenitermin/UbaciZaposleniTerminSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacije/zaposleni/PrijaviZaposleniSO.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/repository/Repository.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/repository/db/DbConnectionFactory.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/repository/db/DbRepository.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/repository/db/impl/DbRepositoryGeneric.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/server/Server.java</file>
+            <file>file:/C:/Users/lazza/OneDrive/Desktop/LazarIvosevic/LazarIvosevic_v2Final/LazarIvosevic_Klijent/src/operacija/ugovor/PretraziUgovoreSO.java</file>
+        </group>
+    </open-files>
+</project-private>
